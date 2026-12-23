@@ -8,6 +8,6 @@ Setup guides with pictures: [Mac](https://helloauth.app/setup/mac/) · [Windows]
 
 <img src="app.png" width="420" alt="HelloAuth with five made-up accounts" />
 
-This repository holds the finished apps only, not their source code. HelloAuth is in private testing: you need an invited email address to create an account.
+This repository holds the finished apps only, not their source code. Anyone can create an account. HelloAuth is new and has not had an outside security audit yet, so keep your codes in a second authenticator too.
 
 Questions: help@helloauth.app. Never send anyone your recovery key, your password or a code.
